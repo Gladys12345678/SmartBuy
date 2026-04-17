@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCart</title>
+    <meta name="description" content="SmartCart - Your intelligent shopping assistant. Find products within your budget and track price drops.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SmartCart</h1>
+            <p>Your intelligent shopping assistant</p>
+        </header>
+
+        <section class="controls">
+            <div class="input-group">
+                <input type="number" id="budgetInput" placeholder="Enter your budget (₹)" aria-label="Budget input">
+                <button id="showProductsBtn">Show Products</button>
+            </div>
+            <div class="action-buttons">
+                <button id="wishlistBtn" class="secondary-btn">Add to Wishlist</button>
+                <button id="priceDropBtn" class="secondary-btn">Check Price Drop</button>
+            </div>
+        </section>
+
+        <section class="main-content">
+            <div class="products-container">
+                <h2>Products</h2>
+                <ul id="productList" class="product-list">
+                    <!-- Products will be injected here via JS -->
+                </ul>
+            </div>
+            
+            <div class="wishlist-container">
+                <h2>Wishlist</h2>
+                <ul id="wishlistList" class="wishlist-list">
+                    <!-- Wishlist items will be injected here via JS -->
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
